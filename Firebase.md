@@ -13,6 +13,7 @@ firebase/clientApp.ts
 
 
 Auth.ts
+
 <img width="539" alt="image" src="https://user-images.githubusercontent.com/72956452/224470553-14c84ad0-10cd-4002-a077-844d51fbd076.png">
 <img width="447" alt="image" src="https://user-images.githubusercontent.com/72956452/224470607-0c727877-71a9-451e-8662-77605fbcbc95.png">
 
