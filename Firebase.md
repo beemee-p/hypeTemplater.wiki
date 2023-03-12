@@ -3,10 +3,12 @@ Ref: https://www.youtube.com/watch?v=awd_oYcmrRA
 
 
 .env.local
+
 <img width="653" alt="image" src="https://user-images.githubusercontent.com/72956452/224470375-0918ab37-a0f4-4ec0-a31a-7a454bd6f352.png">
 
 
 firebase/clientApp.ts
+
 <img width="880" alt="image" src="https://user-images.githubusercontent.com/72956452/224470323-920f574e-8f1c-4bde-8a22-a2f23c5994ce.png">
 
 
